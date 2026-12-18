@@ -7,7 +7,7 @@
 #
 # The build stage runs on the build machine's architecture and cross-compiles,
 # so building for arm64 on amd64 needs no emulation.
-FROM --platform=$BUILDPLATFORM golang:1.27.2-alpine3.24@sha256:f92b6ef800e499660581efdabdf25d9d817a9d124eaf900924f0504e7e27e12d AS build
+FROM --platform=$BUILDPLATFORM golang:1.27.5-alpine3.24@sha256:73ccbb50bd7aee45389a12248d61e76f144a841429551fd6208201b535b09868 AS build
 ARG TARGETOS
 ARG TARGETARCH
 ARG VERSION=dev
